@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "created_at": 1770938911,
+  "chats": {
+    "-1003756691599": {
+      "title": "тест AurGame",
+      "admins": [
+        6415264596,
+        7015739091
+      ],
+      "banned": [],
+      "scammers": [],
+      "stats": {
+        "6415264596": {
+          "user_id": 6415264596,
+          "username": "aurum_hold",
+          "first_name": "SONIC",
+          "wins": 6,
+          "losses": 1,
+          "ties": 0,
+          "games": {
+            "dice": {
+              "wins": 2,
+              "losses": 0,
+              "ties": 0
+            },
+            "darts": {
+              "wins": 4,
+              "losses": 1,
+              "ties": 0
+            },
+            "rps": {
+              "wins": 0,
+              "losses": 0,
+              "ties": 0
+            }
+          },
+          "paid_ok": 2,
+          "paid_auto": 2,
+          "scam_reports": 2,
+          "last_play_ts": 1770942944
+        },
+        "7015739091": {
+          "user_id": 7015739091,
+          "username": "Sydyia",
+          "first_name": "⚜️Верховный⚜️",
+          "wins": 1,
+          "losses": 6,
+          "ties": 0,
+          "games": {
+            "dice": {
+              "wins": 0,
+              "losses": 2,
+              "ties": 0
+            },
+            "darts": {
+              "wins": 1,
+              "losses": 4,
+              "ties": 0
+            },
+            "rps": {
+              "wins": 0,
+              "losses": 0,
+              "ties": 0
+            }
+          },
+          "paid_ok": 1,
+          "paid_auto": 0,
+          "scam_reports": 0,
+          "last_play_ts": 1770942944
+        }
+      },
+      "duels": {},
+      "settlements": {},
+      "next_duel_id": 15,
+      "next_settle_id": 10,
+      "config": {
+        "games": {
+          "dice": true,
+          "darts": true,
+          "rps": true
+        },
+        "min_bet": 1,
+        "max_bet": 100,
+        "duel_open_sec": 180,
+        "settle_open_sec": 180,
+        "rps_choice_sec": 180,
+        "result_delay_sec": 2,
+        "auto_delete_enabled": true,
+        "ui_delete_sec": 180,
+        "ui_kb_remove_sec": 120,
+        "settle_delete_sec": 180,
+        "settle_kb_remove_sec": 180,
+        "scam_msg_delete_sec": 300
+      },
+      "reset_policy": {
+        "clear_duels": true,
+        "clear_settlements": true,
+        "clear_stats": true,
+        "clear_banned": true,
+        "clear_scammers": true,
+        "clear_admins": false,
+        "clear_settings": false
+      }
+    }
+  },
+  "errors": [
+    {
+      "ts": 1770939583,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939607,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939613,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939621,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939627,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939637,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939657,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939664,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939671,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939680,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939687,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939703,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939722,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939747,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939783,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939818,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939854,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939889,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939925,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939961,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770939998,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940010,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940017,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940026,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940034,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940048,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940066,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940085,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940112,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940147,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940183,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940218,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940254,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940289,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940325,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940368,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940404,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940617,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940624,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940633,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940639,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940647,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940656,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940663,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940674,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940693,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940719,
+      "chat_id": null,
+      "user_id": null,
+      "type": "Conflict",
+      "text": "Conflict: terminated by other getUpdates request; make sure that only one bot instance is running"
+    },
+    {
+      "ts": 1770940952,
+      "chat_id": -1003756691599,
+      "user_id": 6415264596,
+      "type": "TimedOut",
+      "text": "Timed out"
+    },
+    {
+      "ts": 1770942346,
+      "chat_id": -1003756691599,
+      "user_id": 6415264596,
+      "type": "TimedOut",
+      "text": "Timed out"
+    },
+    {
+      "ts": 1770942536,
+      "chat_id": -1003756691599,
+      "user_id": 6415264596,
+      "type": "TimedOut",
+      "text": "Timed out"
+    }
+  ]
+}
